@@ -1,0 +1,9 @@
+venv/
+dataset/
+backend/gesture_model.pkl
+__pycache__/
+*.pyc
+.env
+node_modules/
+dist/
+build/

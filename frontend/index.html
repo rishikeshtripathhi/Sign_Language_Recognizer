@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sign Language Recognizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Sign Language Recognizer</h1>
+        <p>Real-time Gesture Recognition</p>
+        <button id="themeToggle" class="theme-toggle">🌙 Dark Mode</button>
+
+    </header>
+
+    <main class="container">
+        <section class="video-section">
+            <h2>Live Camera</h2>
+            <video id="video" autoplay></video>
+        </section>
+
+        <section class="result-section">
+            <h2>System Status</h2>
+            <div id="status" class="status idle">Idle</div>
+
+            <div id="scanner" class="scanner hidden">
+                <div class="spinner"></div>
+                <p>Scanning gesture...</p>
+            </div>
+
+
+            <h2>Recognized Output</h2>
+            <div id="text" class="output-text">---</div>
+            <button id="speakBtn" class="speak-btn">🔊 Speak</button>
+
+            <h2>Recognition History</h2>
+            <ul id="history" class="history-list"></ul>
+
+            <div class="controls">
+                <button id="startBtn">Start</button>
+                <button id="stopBtn" disabled>Stop</button>
+            </div>
+            
+        </section>
+    </main>
+
+    <footer>
+        <p>AI-Based Sign Language Translator</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
